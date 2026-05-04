@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieStream Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <h2 class="logo">M-Dash</h2>
+            <ul>
+                <li class="active">Home</li>
+                <li>Trending</li>
+                <li>Library</li>
+                <li>Favorites</li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content">
+            <header>
+                <input type="text" id="searchBar" placeholder="Search movies...">
+                <div class="user-profile">Profile</div>
+            </header>
+
+            <section class="hero" id="heroSection">
+                <div class="hero-details">
+                    <h1 id="featuredTitle">Loading...</h1>
+                    <p id="featuredDesc">Movie description goes here.</p>
+                    <button class="btn-play">Play Now</button>
+                </div>
+            </section>
+
+            <section class="movie-grid" id="movieGrid">
+                <!-- Movies will be injected here by App.js -->
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
